@@ -58,6 +58,11 @@ export const messages = {
       whyFocusTitle: "ABC-ի հիմնական նպատակային ուղղությունները",
       testimonialsTitle: "Կարծիքներ",
       partnersTitle: "Թվային Բիզնեսբուք",
+      videoTitle: "ՀԱՅԱՍՏԱՆԻ ՏՆՏԵՍՈՒԹՅՈՒՆ․ 35-ԱՄՅԱ ՃԱՆԱՊԱՐՀ",
+      videoDescription:
+        "Վավերագրական ֆիլմ՝ նվիրված Հայաստանի անկախության 35-ամյակին եւ նրա տնտեսության 35-ամյա ճանապարհին, որը ներկայացնում է երկրի տնտեսական զարգացումը, ձեռքբերումները, մարտահրավերները եւ վերափոխումը։",
+      videoPlay: "Դիտել տեսանյութը",
+      videoClose: "Փակել",
     },
     about: {
       title: "Մեր մասին",
@@ -210,6 +215,11 @@ export const messages = {
       whyFocusTitle: "Основные стратегические направления ABC",
       testimonialsTitle: "Отзывы",
       partnersTitle: "Цифровой Бизнесбук",
+      videoTitle: "ЭКОНОМИКА АРМЕНИИ: 35-ЛЕТНИЙ ПУТЬ",
+      videoDescription:
+        "Документальный фильм, посвящённый 35-летию независимости Армении и 35-летнему пути её экономики, рассказывающий об экономическом развитии страны, её достижениях, вызовах и трансформации.",
+      videoPlay: "Смотреть видео",
+      videoClose: "Закрыть",
     },
     about: {
       title: "О нас",
@@ -362,6 +372,11 @@ export const messages = {
       whyFocusTitle: "Main strategic directions of ABC",
       testimonialsTitle: "Testimonials",
       partnersTitle: "Digital Businessbook",
+      videoTitle: "ARMENIAN ECONOMY: 35-YEAR JOURNEY",
+      videoDescription:
+        "Documentary film dedicated to the 35th anniversary of Armenia’s independence and the 35-year journey of its economy, highlighting the country's economic development, achievements, challenges, and transformation.",
+      videoPlay: "Play video",
+      videoClose: "Close",
     },
     about: {
       title: "About Us",

@@ -4,6 +4,7 @@ import { useState } from 'react';
 import {
   BadgeCheck,
   CheckCheck,
+  Clapperboard,
   HeartHandshake,
   Link,
   Target,
@@ -11,6 +12,7 @@ import {
 import Image from 'next/image';
 import { useLanguage } from '../lib/i18n/LanguageContext';
 import RevealSection from './RevealSection';
+import YouTubeVideoModal from './YouTubeVideoModal';
 
 const sectionImages = {
   welcome: '/img/aboutUs.avif',
@@ -179,6 +181,19 @@ export default function HomePageClient({ partners = null }) {
                 />
               </div>
             </div>
+          </div>
+        </RevealSection>
+
+        <RevealSection className="rounded-3xl border border-brand-blue/20 bg-brand-light p-6 shadow-lg shadow-brand-blue/10 lg:p-10">
+          <SectionHeader icon={<Clapperboard className="h-6 w-6" />} title={t.landing.videoTitle} />
+          <div className="mx-auto max-w-4xl">
+            <p className="mb-8 text-center leading-relaxed text-slate-700">{t.landing.videoDescription}</p>
+            <YouTubeVideoModal
+              videoId="zikjdK0b4eY"
+              title={t.landing.videoTitle}
+              playLabel={t.landing.videoPlay}
+              closeLabel={t.landing.videoClose}
+            />
           </div>
         </RevealSection>
 
